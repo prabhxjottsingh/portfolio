@@ -16,7 +16,7 @@ import {
 
 const Contact = () => {
   const contactInfo = {
-    email: "prabhxs@gmail.com",
+    email: "prabh.singh.dev@gmail.com",
     phone: "+91-9772977123",
     linkedin: "https://www.linkedin.com/in/prabhxjottsingh/",
     github: "https://github.com/prabhxjottsingh",
